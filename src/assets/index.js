@@ -18,5 +18,5 @@ export function systemShots(slug) {
 export { default as malariaImg }      from './malaria-img.png'
 export { default as kijaniImg }       from './work/kijani-galleries.webp'
 export { default as bloomImg }        from './work/bloom-beauty.webp'
-export { default as cvPdf }       from './cv/Daniel_Gachiri_Mwangi_CV_profile.pdf'
+export { default as cvPdf }       from './cv/Daniel_Gachiri_Mwangi_CV_Profile.pdf'
 export { default as resumePdf }   from './resume/Daniel_Gachiri_Mwangi_Resume.pdf'
