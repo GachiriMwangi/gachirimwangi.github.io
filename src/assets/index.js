@@ -2,7 +2,7 @@
 // Import from this file anywhere you need an asset path.
 
 export { default as heroPhoto }   from './hero.png'
-export { default as aboutPhoto }  from './about.png'
+export { default as aboutPhoto }  from './about.jpg'
 export { default as bgImage }     from './bg_1.jpg'
 
 // System screenshots: src/assets/systems/<slug>-main.webp, <slug>-1.webp, <slug>-2.webp …
